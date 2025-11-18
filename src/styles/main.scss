@@ -1,0 +1,11 @@
+@use './normalize.scss';
+@use './fonts.scss';
+@use './variables.scss';
+@use './utils.scss';
+@use './globals.scss';
+
+body {
+  p {
+    color: red;
+  }
+}
